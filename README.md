@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-This project demonstrates an ETL pipeline for Pokemon data, to help me understand better of ETL API fetching flow 🤓. The pipeline fetches Pokemon information from the PokeAPI, transforms nested JSON structures into a flat, analysis-ready format, and stores both raw and processed data locally with timestamps for tracking.
+This project demonstrates an ETL pipeline for Pokemon data, to help me understand better of ETL API fetching flow. The pipeline fetches Pokemon information from the PokeAPI, transforms nested JSON structures into a flat, analysis-ready format, and stores both raw and processed data locally with timestamps for tracking.
 
-😼 made this project after getting the hype from my older brother and sister, they're actively collecting Pokemon cards!
+*made this project after getting the hype from my older brother and sister, they're actively collecting Pokemon cards!
 
 ## Project Structure
 
